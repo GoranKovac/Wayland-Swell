@@ -1,6 +1,8 @@
 # Wayland-Swell
 Releases
 
+https://forum.cockos.com/showthread.php?t=305832
+
 Here you can download latest release for Wayland-Swell
 
 1. Extract
